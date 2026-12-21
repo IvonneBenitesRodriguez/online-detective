@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interaktive Übungsseite: Kinder finden 15 Hinweise auf einer erfundenen Fake-News-Seite.">
+  <!-- Training page that imitates a scam site: keep it out of search results -->
+  <meta name="robots" content="noindex">
+  <title>Blockwelt-News Detektiv-Übung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Google+Sans+Flex:opsz,wght@6..144,400..800&family=Roboto+Flex:opsz,wght@8..144,400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap" id="app">
+  <div class="bar">
+    <h1>Online-Detektive · Echt oder Fake?</h1>
+    <span class="count" id="count">0 / 15 gefunden</span>
+    <span class="spacer"></span>
+    <button type="button" id="btnAll">Alle zeigen</button>
+    <button type="button" id="btnList">Lösungen einblenden</button>
+    <button type="button" id="btnReset" class="primary">Neu starten</button>
+  </div>
+  <p class="hint">Die Kinder rufen, was komisch ist. Klick auf die Stelle: dann erscheint die Nummer mit der Erklärung.</p>
+
+  <div class="browser detective" id="browser">
+    <div class="tabs">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div class="tab">SCHOCK!!! BLOCKWELT wird GELÖSCHT!!! – Blockwelt-News</div>
+    </div>
+    <div class="addr">
+      <div class="urlbox">
+        <span class="clue" data-clue="2" tabindex="0" style="display:inline-flex">
+          <svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><path fill="#463832" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 0 1 6 0v3H9Z"/></svg>
+        </span>
+        <span class="clue url" data-clue="1" tabindex="0">https://www.bl0ckwelt-news.de/schock-news</span>
+      </div>
+    </div>
+
+    <div class="site">
+      <div class="masthead">
+        <div class="logo">BL0CKWELT-NEWS</div>
+        <div class="nav"><span>Start</span><span>Schock-News</span><span>Gratis</span><span>Gewinnspiele</span></div>
+      </div>
+      <div class="ticker"><span>+++ EILMELDUNG +++ BLOCKWELT WIRD MORGEN GELÖSCHT +++ ALLE MÜNZEN WEG +++ JETZT KONTO RETTEN +++</span></div>
+
+      <div class="cols">
+        <article>
+          <h2 class="headline clue" data-clue="3" tabindex="0">SCHOCK!!! DAS SPIEL BLOCKWELT WIRD MORGEN FÜR IMMER GELÖSCHT!!!</h2>
+          <div class="meta">
+            <span class="clue" data-clue="4" tabindex="0">Von: Admin123</span>
+            <span class="clue" data-clue="5" tabindex="0">12. März 2019</span>
+            <span>Lesezeit: 1 Minute</span>
+          </div>
+
+          <div class="pixel" aria-hidden="true" id="pixel"></div>
+
+          <p><span class="clue" data-clue="7" tabindex="0">Die Spiel BLOCKWELT wird morgen gelöscht. Alle Spieller verlieren ihre Münzen und Skins für imer!</span> Die Firma will das geheim halten, aber wir haben es zuerst erfahren.</p>
+          <p>Woher wir das wissen? <span class="clue" data-clue="6" tabindex="0">Ein Freund von meinem Cousin kennt jemanden bei der Firma.</span> Das ist 100 % sicher!!!</p>
+          <p>Es gibt nur einen Weg, dein Konto zu retten: Gib dein Passwort rechts ein, bevor die Zeit abläuft!</p>
+
+          <div class="chain clue" data-clue="12" tabindex="0">Teile diesen Artikel mit 10 Freunden! Sonst wird DEIN Konto auch gelöscht!!!</div>
+
+          <div class="clue" data-clue="13" tabindex="0">
+            <div class="reactions">1.000.000 Likes · 999.999 Kommentare</div>
+            <div class="comments">
+              <div class="comment"><b>user_88231:</b> Stimmt!!! Sofort Passwort eingeben!!!</div>
+              <div class="comment"><b>user_88232:</b> Stimmt!!! Sofort Passwort eingeben!!!</div>
+              <div class="comment"><b>user_88233:</b> Stimmt!!! Sofort Passwort eingeben!!!</div>
+            </div>
+          </div>
+        </article>
+
+        <aside>
+          <div class="ad clue" data-clue="8" tabindex="0">
+            <h3>NUR NOCH</h3>
+            <div class="timer" id="timer">09:59</div>
+            <p>bis dein Konto für immer weg ist!</p>
+          </div>
+
+          <form class="login clue" data-clue="9" tabindex="0" id="loginForm" autocomplete="off">
+            <h3>Rette dein Konto!</h3>
+            <label for="fakeUser">Benutzername</label>
+            <input id="fakeUser" type="text" placeholder="Dein Name" readonly tabindex="-1">
+            <label for="fakePass">Passwort</label>
+            <input id="fakePass" type="text" placeholder="Dein Passwort" readonly tabindex="-1">
+            <span class="fakebtn">JETZT RETTEN</span>
+          </form>
+
+          <div class="ad clue" data-clue="10" tabindex="0">
+            <h3>GLÜCKWUNSCH!</h3>
+            <p>Du bist der <b>1.000.000. Besucher</b>! Du hast ein neues Handy gewonnen!</p>
+            <span class="fakebtn">GEWINN ABHOLEN</span>
+          </div>
+
+          <div class="ad clue" data-clue="11" tabindex="0">
+            <h3>GRATIS MÜNZEN!!!</h3>
+            <p>Lade unseren Münz-Generator herunter und bekomme 99.999 Münzen.</p>
+            <span class="fakebtn">DOWNLOAD.exe</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="footer">
+        <span>© 2019 Bl0ckwelt-News</span>
+        <span class="clue" data-clue="14" tabindex="0">Impressum: —</span>
+        <span>Kontakt: —</span>
+      </div>
+
+      <div class="cookie clue" data-clue="15" tabindex="0">
+        <p><b>Wir lieben Cookies!</b> Mit „OK“ stimmst du allen Cookies und Partnern zu.</p>
+        <span class="fakebtn">ALLE AKZEPTIEREN</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="answers">
+    <h2>Lösungen für die Detektive</h2>
+    <ol class="list" id="list"></ol>
+  </section>
+  <p class="note">Übungsseite für den Workshop „Online-Detektive“ (ReDI School Berlin). Die Seite, das Spiel „Blockwelt“ und alle Namen sind erfunden. Die Felder speichern und senden nichts.</p>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
