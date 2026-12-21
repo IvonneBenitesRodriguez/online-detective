@@ -6,6 +6,7 @@ Created for the "Online-Detektive" workshop in the Digital Citizenship series at
 
 ![The Blockwelt-News training page with some clues revealed](images/screenshot.png)
 
+
 ## How it works
 
 The page imitates a sensational news blog, "Blockwelt-News", which claims that a popular game will be deleted tomorrow. It hides **15 warning signs**. The children call out what looks wrong, the facilitator clicks on it, and a numbered explanation appears.
@@ -18,6 +19,11 @@ The page imitates a sensational news blog, "Blockwelt-News", which claims that a
 | Sources | No real author, an old date, a "friend of my cousin" as the source, no legal notice |
 | Scams and malware | Fake prizes and a "free coins" download |
 | Manipulation | Fake likes, copied comments and a cookie banner with no "reject" option |
+
+## Please visit the site:
+
+https://ivonnebenitesrodriguez.github.io/online-detective/
+
 
 ## Facilitator controls
 
